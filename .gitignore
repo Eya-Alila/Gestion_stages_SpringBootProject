@@ -1,0 +1,20 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+*.log
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.factorypath
+.sts4/
+
+# Environnement local
+.env
+*.local
+
+# Enonce du projet (non versionne)
+/Mini-projet-Spring-Boot*.pdf
