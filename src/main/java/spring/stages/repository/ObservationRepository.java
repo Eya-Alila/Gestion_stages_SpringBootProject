@@ -9,4 +9,6 @@ import spring.stages.model.Observation;
 public interface ObservationRepository extends JpaRepository<Observation, Long> {
 
 	List<Observation> findByStageIdOrderByDateCreationDesc(Long stageId);
+
+	boolean existsByAuteurId(Long enseignantId);
 }
